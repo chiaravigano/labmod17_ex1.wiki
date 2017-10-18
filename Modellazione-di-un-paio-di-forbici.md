@@ -1,5 +1,3 @@
-* * Modellazione di un paio di forbici * *
-
 1. Dopo aver inserito le tre immagini come riferimento, iniziare a modellare il paio di forbici partendo da un cilindro posizionato sull'immagine mediante la visone "top", questo cilindro deve avere 17 "lati".
 ![](https://github.com/chiaravigano/labmod17_ex1/blob/master/img/tutorial/870057%201.png)
 
